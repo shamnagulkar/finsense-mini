@@ -1,0 +1,11 @@
+venv/
+ve/
+__pycache__/
+*.pyc
+.DS_Store
+*.numbers
+sales_data_sample.csv
+Untitled.ipynb
+Untitled1.ipynb
+.ipynb_checkpoints/
+anaconda_projects/
