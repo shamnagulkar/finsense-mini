@@ -1,15 +1,15 @@
 
-# 💰 FinSense — AI-Powered Personal Expense Analyzer
+#  FinSense — AI-Powered Personal Expense Analyzer
 
 > Final Year Mini Project | ML Subject Submission
 
-## 🎯 What It Does
+##  What It Does
 - **Auto-categorizes** transactions using NLP + Logistic Regression (TF-IDF)
 - **Visualizes** spending patterns with interactive charts
 - **Detects** your spending personality using rule-based analysis
 - **Nudges** you with personalized saving tips
 
-## 🛠️ Tech Stack
+##  Tech Stack
 | Layer | Tool |
 |-------|------|
 | ML Model | TF-IDF + Logistic Regression (Scikit-learn) |
@@ -17,7 +17,7 @@
 | Charts | Plotly |
 | Data | Pandas |
 
-## 🚀 Setup & Run
+##  Setup & Run
 
 ### Step 1 — Install dependencies
 ```bash
@@ -52,7 +52,7 @@ finsense_mini/
 └── model.pkl            # Saved model after running train_model.py
 ```
 
-## 🧠 ML Details
+##  ML Details
 - **Algorithm:** Logistic Regression with TF-IDF vectorization
 - **Features:** Transaction description text (unigrams + bigrams)
 - **Categories:** Food & Dining, Transportation, Shopping, Entertainment, Education, Health, Bills & Utilities, Transfers & Finance
@@ -64,7 +64,7 @@ finsense_mini/
 3. Click **"Use Demo Data"** to see it in action OR upload your own CSV
 4. CSV format: `date, description, amount`
 
-## 🔮 Future Scope (Final Year Project)
+##  Future Scope (Final Year Project)
 - Add persistent user accounts
 - Bank statement PDF parsing
 - Time series forecasting (Prophet)
@@ -72,5 +72,5 @@ finsense_mini/
 - Behavioral nudge engine with RL
 - Mobile app
 
-## 👥 Team
+## Team
 Built as ML subject mini project — foundation for FinSense final year project.
